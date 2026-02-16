@@ -1,0 +1,27 @@
+ h1{ font-family: "Roboto", sans-serif}
+ body{background-image: url(sfondo.jpg);}
+ .navbar{color: white; font-weight: 900;}
+ nav{display: flex; align-items: center;justify-content: space-around;}
+ .bottone{margin-right: 10vh;background-color: yellow; border-radius: 10vh; width: 20vh;padding: 10px 5px; font-weight: 900;}
+ .white{color:white; position: absolute; margin-top: 10vh;}
+ .yellow{color: yellow; position: absolute;margin-top: 10vh;margin-left: 7vh;}
+ .articolo{color: yellow;font-size: 15px; margin-top: 15vh;margin-left: 15vh;}
+ .blog{color: white; margin-left: 15vh; }
+ .immagine{max-height: 250px; border-radius: 20px;}
+ .data{color: yellow; margin-left: 15vh; margin-top: 2vh; font-size: 2vh;}
+ .scritto{color: white;}
+ section{display: flex;justify-content: space-between;margin-left: 15vh;margin-right: 15vh;}
+ p{color:yellow; margin-left: 18vw;display: none;}
+ article:hover p{display: inline-block;}
+ article{font-family: "Oswald", sans-serif; max-width: 24vw;}
+ button:hover{background-color:orange;}
+ .immagine:hover{transform: scale(1.05);}
+aside{background-color: yellow;display: flex;flex-direction: column; flex-wrap: wrap;height: 60vh;width: 1vh;}
+.iride{background-color: yellow; width: 168.2vh;height: 1vh;margin-left: 15vh; }
+a{color: inherit;text-decoration: none;}
+.luca{height: 40px; background-color:yellow; margin: 5vh 190vh;}
+.luca:hover{background-color: orange;}
+
+
+
+
